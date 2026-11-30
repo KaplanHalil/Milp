@@ -3,7 +3,7 @@ Gurobi 11.0.3 (linux64, gurobi_cl) logging started Tue Sep 17 15:19:49 2024
 
 Set parameter Username
 Set parameter LogFile to value "gurobi.log"
-Using license file /home/halil/gurobi.lic
+Using license file ~/gurobi.lic
 Academic license - for non-commercial use only - expires 2025-09-16
 
 Gurobi Optimizer version 11.0.3 build v11.0.3rc0 (linux64 - "Ubuntu 22.04.5 LTS")
@@ -124,7 +124,7 @@ Gurobi 11.0.3 (linux64, gurobi_cl) logging started Wed Sep 18 10:02:52 2024
 
 Set parameter Username
 Set parameter LogFile to value "gurobi.log"
-Using license file /home/halil/gurobi.lic
+Using license file ~/gurobi.lic
 Academic license - for non-commercial use only - expires 2025-09-16
 
 Gurobi Optimizer version 11.0.3 build v11.0.3rc0 (linux64 - "Ubuntu 22.04.5 LTS")
@@ -246,7 +246,7 @@ Gurobi 11.0.3 (linux64, gurobi_cl) logging started Wed Sep 18 10:28:59 2024
 
 Set parameter Username
 Set parameter LogFile to value "gurobi.log"
-Using license file /home/halil/gurobi.lic
+Using license file ~/gurobi.lic
 Academic license - for non-commercial use only - expires 2025-09-16
 
 Gurobi Optimizer version 11.0.3 build v11.0.3rc0 (linux64 - "Ubuntu 22.04.5 LTS")
